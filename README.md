@@ -13,3 +13,9 @@ How to Install (Prism Launcher):
 2. Open Prism Launcher and drag-and-drop the .zip directly into the launcher window.
 3. Click OK to import and launch!
 Want me to tweak the tone (more meme/hype or short and minimal), or add a section for your sword's item ID / command so players can spawn it in fresh worlds?
+
+
+
+
+Warning: launchers for java is not on ios or ipados or android like .dmgs and applmage and exe's, for a altenitive use this launcher: 
+https://github.com/Witch-Launcher/Witch_launcher/releases/tag/release
