@@ -17,6 +17,7 @@ Note: prisimlauncher is not for android/ all apple devices exept macs, instead u
 1. unzip the zipped file u downloaded
 2. navigate the the witch launcher's versions folder
 3. before putting the file there and going straight to Minecraft and clicking play open the unzipped folder and copy the minecraft folder inside and move it to that same verstions folder, then remove the old file and put it somewhere safe for the feuture.
+4. before saying its not there force close withc launcher and then boot it back up and then try to find it in the instances thing , if its not showing up tag me on issures tab, if it appears have fun!
 
 Warning: launchers for java is not on ios or ipados or android like .dmgs and applmage and exe's, for a altenitive use this launcher: 
 https://github.com/Witch-Launcher/Witch_launcher/releases/tag/release
