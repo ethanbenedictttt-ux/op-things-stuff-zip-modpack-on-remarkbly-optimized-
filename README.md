@@ -11,11 +11,12 @@ What's Included:
 How to Install (Prism Launcher):
 1. Download the .zip file from the Releases tab.
 2. Open Prism Launcher and drag-and-drop the .zip directly into the launcher window.
-3. Click OK to import and launch!
-Want me to tweak the tone (more meme/hype or short and minimal), or add a section for your sword's item ID / command so players can spawn it in fresh worlds?
+3. Click OK to import and launch
 
-
-
+Note: prisimlauncher is not for android/ all apple devices exept macs, instead use witch launcher (linked below) and heres the steps:
+1. unzip the zipped file u downloaded
+2. navigate the the witch launcher's versions folder
+3. before putting the file there and going straight to Minecraft and clicking play open the unzipped folder and copy the minecraft folder inside and move it to that same verstions folder, then remove the old file and put it somewhere safe for the feuture.
 
 Warning: launchers for java is not on ios or ipados or android like .dmgs and applmage and exe's, for a altenitive use this launcher: 
 https://github.com/Witch-Launcher/Witch_launcher/releases/tag/release
